@@ -45,8 +45,8 @@ body {
 }
 
 .logo img {
-    width: 100px !important;
-    height: 100px !important;
+    width: 55px !important;
+    height: 55px !important;
     max-width: none !important;
     max-height: none !important;
     object-fit: contain;
